@@ -69,6 +69,7 @@ CONTENT_SECURITY_POLICY = {
             'https://*.tile.openstreetmap.org',
             'https://tile.openstreetmap.org',
             'https://unpkg.com',
+            'https://basemaps.cartocdn.com',
         ],
         'script-src': [
             "'self'",
@@ -81,7 +82,7 @@ CONTENT_SECURITY_POLICY = {
             'https://www.google.com',
             'https://www.gstatic.com',
             'https://ajax.googleapis.com',
-            "https://cdnjs.cloudflare.com",
+            'https://cdnjs.cloudflare.com',
         ],
         'style-src': [
             "'self'",
