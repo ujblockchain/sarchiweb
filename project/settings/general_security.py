@@ -8,6 +8,8 @@ CSRF_COOKIE_SAMESITE = 'Strict'
 SESSION_COOKIE_SAMESITE = 'Strict'
 SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 SALT_KEY = env.get('SALT_KEY')
+SECURE_REFERRER_POLICY = 'strict-origin-when-cross-origin'
+
 
 # axes settings
 SILENCED_SYSTEM_CHECKS = env.get('SILENCED_SYSTEM_CHECKS', cast='list')

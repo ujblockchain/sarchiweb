@@ -1,4 +1,4 @@
-from project.settings import env
+from project.settings import BASE_DIR, PROJECT_DIR, env
 
 ALLOWED_HOSTS = ['ujblockchain.co.za']
 ADMIN_PATH = env.get('ADMIN_PATH')
@@ -100,3 +100,17 @@ AUTHENTICATION_BACKENDS = [
 SITE_ID = 1
 # custom user
 AUTH_USER_MODEL = 'user.Users'
+
+# static files (css, javascript, images)
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+STATICFILES_DIRS = [f'{PROJECT_DIR}/static']
+
+STORAGES = {
+    'default': {
+        'BACKEND': 'django.core.files.storage.FileSystemStorage',
+    },
+    'staticfiles': {
+        'BACKEND': 'whitenoise.storage.CompressedManifestStaticFilesStorage',
+    },
+}

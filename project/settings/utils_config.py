@@ -41,11 +41,6 @@ TEMPLATES = [
     },
 ]
 
-# static files (css, javascript, images)
-STATIC_URL = '/static/'
-STATIC_ROOT = BASE_DIR / 'staticfiles'
-STATICFILES_DIRS = [f'{PROJECT_DIR}/static']
-
 # default primary key field type
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
@@ -62,10 +57,11 @@ sentry_sdk.init(
     # Set traces_sample_rate to 1.0 to capture 100%
     # of transactions for performance monitoring.
     traces_sample_rate=1.0,
-    # Set profiles_sample_rate to 1.0 to profile 100%
-    # of sampled transactions.
-    # We recommend adjusting this value in production.
-    profiles_sample_rate=1.0,
+    # Enables Profiling.
+    # Set to 1.0 to profile 100% of sessions.
+    profile_session_sample_rate=1.0,
+    # Profiles are collected while there is an active span.
+    profile_lifecycle="trace",
 )
 
 IMPORT_FORMATS = [CSV, XLSX]
