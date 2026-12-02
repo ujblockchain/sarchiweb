@@ -910,9 +910,9 @@
     </footer>
 
     <script nonce="{{ request.csp_nonce }}" src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script nonce="{{ request.csp_nonce }}" src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
-    <script nonce="{{ request.csp_nonce }}"
-        src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js"></script>
+    <script nonce="{{ request.csp_nonce }}" src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+    <script nonce="{{ request.csp_nonce }}" src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js" integrity="sha384-Dr98ddmUw2QkdCarNQ+OL7xLty7cSxgR0T7v1tq4UErS/qLV0132sBYTolRAFuOV" crossorigin="anonymous"></script>
+    <script nonce="{{ request.csp_nonce }}" src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js" integrity="sha384-X851DfJya74LCGQDzWnbODy5bjWM4mSTRmcVU7TBSM4kpgwi+2uCmQlHYv52cm0Z" crossorigin="anonymous"></script>
     <script nonce="{{ request.csp_nonce }}" src="{{ static('js/baciss-support.js') }}"></script>
 </body>
 </body>

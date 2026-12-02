@@ -75,7 +75,7 @@
             &copy; {% now "Y" %} University of Johannesburg Blockchain Research Chair.
         </footer>
 
-        <script  nonce="{{ request.csp_nonce }}" src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js"></script>
+        <script nonce="{{ request.csp_nonce }}" src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js" integrity="sha384-X851DfJya74LCGQDzWnbODy5bjWM4mSTRmcVU7TBSM4kpgwi+2uCmQlHYv52cm0Z" crossorigin="anonymous"></script>
         <script nonce="{{ request.csp_nonce }}">
             (async () => {
                 await window.tsParticles.load("particles-container", {
