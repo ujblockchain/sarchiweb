@@ -49,6 +49,7 @@ CONTENT_SECURITY_POLICY = {
             'https://cdn.jsdelivr.net',
             'https://www.google-analytics.com',
             'https://unpkg.com',
+            'https://www.google.com'
         ],
         'font-src': [
             "'self'",
